@@ -1,0 +1,108 @@
+
+.span1{
+  border:2px dotted red;display:block;
+}
+.span2{
+  border:2px dotted green;display:block;
+}
+.div1
+{
+  border:3px dotted red;display:inline;
+}
+.div2{
+  border:3px dotted green;display:inline;
+}
+.cofee-list{
+  list-style-type:square;
+}
+.footer{
+  background-color:#272727;
+  color:white;
+  height:100px;
+  font-size:20px;
+  text-align: center;
+}
+
+.available-coffee{
+  color:black;
+  height:300px;
+  width:300px;
+  font-size:16px;
+}
+.out-of-stock{
+  border-top-style:dotted;
+  border-top-width:2px;
+  border-top-color:black;
+  
+  font-size:17px;
+  font-style:italic;
+  font-family:georgia;
+}
+
+.in-stock{
+  border-bottom-style:dotted;
+  border-bottom-width:2px;
+  border-bottom-color:black;
+  }
+
+.div-img{
+  height:80%;
+   width:100%;
+}
+.div-img{
+  height:80%;
+  width:100%;
+}
+#mocha{
+  color:black;
+}
+.pricing-table{
+  width:100%;
+  border:2px solid brown;
+  font-family:"Arial black,gadget";
+  text-align: center;
+}
+.caption-heading{
+  color: brown;
+}
+th{
+  background-color:chocolate;
+    height:50px;
+    color: white;
+    font-size:22px;
+
+}
+td{
+  height:50px;
+  font-size:21px;
+  color:#7c4c29;
+}
+.tr-out-of-stock:hover{
+  background-color:#ffcccc;
+}
+.tr-in-stock:hover{
+  background-color:#ccffe6;
+}
+.frist-div{
+  height:200px;
+  border:1px solid red;
+  padding:0px 20px 0px 20px;
+}
+.container{
+  height:300px;
+  border:2px solid red;
+}
+.child1{
+  height:100px;
+  width:100px;
+  border:2px soild red;
+  position:relative;
+  left:30px;
+}
+.child2{
+  height:100px;
+  width:100px;
+  border:2px soild blue;
+  position:relative;
+  left:40px;ß
+}
